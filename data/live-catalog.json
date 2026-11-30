@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generatedAt": "2026-11-29T15:22:10.098Z",
+  "generatedAt": "2026-11-30T18:52:34.353Z",
   "offers": {
     "ecoflow-delta-pro": {
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:31.499Z",
+        "checkedAt": "2026-11-30T18:51:58.470Z",
         "note": "Bol blokkeert bots (403) — handmatig in bol-urls.ts"
       }
     },
@@ -14,14 +14,14 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:31.499Z",
+        "checkedAt": "2026-11-30T18:51:58.470Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "ecoflow": {
         "price": 2799,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:31.499Z",
+        "checkedAt": "2026-11-30T18:51:58.471Z",
         "source": "shopify",
         "title": "DELTA Pro 3",
         "image": "https://cdn.shopify.com/s/files/1/0963/3965/6980/files/ecoflow-delta-pro-3-portable-power-station-58715243872599.png"
@@ -31,7 +31,7 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:31.716Z",
+        "checkedAt": "2026-11-30T18:51:58.642Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       }
     },
@@ -39,14 +39,14 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:31.716Z",
+        "checkedAt": "2026-11-30T18:51:58.642Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "bluetti": {
         "price": 1399,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:31.716Z",
+        "checkedAt": "2026-11-30T18:51:58.643Z",
         "source": "shopify",
         "title": "Elite 300",
         "image": "https://cdn.shopify.com/s/files/1/0566/6396/5893/files/Elite300-de-new.webp"
@@ -56,7 +56,7 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:31.969Z",
+        "checkedAt": "2026-11-30T18:51:58.833Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       }
     },
@@ -64,20 +64,20 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:31.969Z",
+        "checkedAt": "2026-11-30T18:51:58.833Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "amazon": {
         "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:31.969Z",
+        "checkedAt": "2026-11-30T18:51:58.833Z",
         "source": "amazon"
       },
       "ecoflow": {
         "price": 1199,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:34.915Z",
+        "checkedAt": "2026-11-30T18:52:01.634Z",
         "source": "shopify",
         "title": "DELTA 2 Max",
         "image": "https://cdn.shopify.com/s/files/1/0963/3965/6980/files/ecoflow-delta-2-max-portable-power-station-51305159590231.png"
@@ -87,14 +87,14 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:35.025Z",
+        "checkedAt": "2026-11-30T18:52:01.722Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "ecoflow": {
         "price": 999,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:35.025Z",
+        "checkedAt": "2026-11-30T18:52:01.722Z",
         "source": "shopify",
         "title": "DELTA 3 Max (2048Wh) / Geen accessoire",
         "image": "https://cdn.shopify.com/s/files/1/0963/3965/6980/files/ecoflow-delta-3-max-series-portable-power-station-1197150547.png"
@@ -104,14 +104,14 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:35.115Z",
+        "checkedAt": "2026-11-30T18:52:01.802Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "bluetti": {
         "price": 899,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:35.115Z",
+        "checkedAt": "2026-11-30T18:52:01.802Z",
         "source": "shopify",
         "title": "Elite 200 V2",
         "image": "https://cdn.shopify.com/s/files/1/0566/6396/5893/files/Elite-200-v2-IFA-2025.webp"
@@ -121,20 +121,20 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:35.264Z",
+        "checkedAt": "2026-11-30T18:52:01.910Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "amazon": {
         "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:35.264Z",
+        "checkedAt": "2026-11-30T18:52:01.911Z",
         "source": "amazon"
       },
       "ecoflow": {
         "price": 599,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:38.096Z",
+        "checkedAt": "2026-11-30T18:52:04.709Z",
         "source": "shopify",
         "title": "DELTA 2",
         "image": "https://cdn.shopify.com/s/files/1/0963/3965/6980/files/ecoflow-delta-2-portable-power-station-52097645347159.png"
@@ -144,20 +144,20 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:38.209Z",
+        "checkedAt": "2026-11-30T18:52:04.787Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "amazon": {
         "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:38.209Z",
+        "checkedAt": "2026-11-30T18:52:04.787Z",
         "source": "amazon"
       },
       "ecoflow": {
         "price": 799,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:40.837Z",
+        "checkedAt": "2026-11-30T18:52:07.426Z",
         "source": "shopify",
         "title": "DELTA 3 Plus / Geen accessoire",
         "image": "https://cdn.shopify.com/s/files/1/0963/3965/6980/files/ecoflow-delta-3-series-portable-power-station-60905350299991.png"
@@ -165,19 +165,16 @@
     },
     "ecoflow-delta-3-classic": {
       "amazon": {
-        "price": 499,
-        "available": true,
+        "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:40.949Z",
-        "source": "amazon",
-        "title": "EF ECOFLOW DELTA 3 Classic Draagbaar powerstation 1024 Wh LiFePO4-batterij, 1800 W AC (3600 W piek), 100 W USB-C, 1 uur snel opladen. Zonnegenerator voor camping, camper en noodstroom thuis",
-        "image": "https://m.media-amazon.com/images/I/6188xsKjUmL._AC_SL1500_.jpg"
+        "checkedAt": "2026-11-30T18:52:07.495Z",
+        "source": "amazon"
       },
       "ecoflow": {
         "price": 499,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:44.429Z",
+        "checkedAt": "2026-11-30T18:52:10.131Z",
         "source": "shopify",
         "title": "DELTA 3 Classic",
         "image": "https://cdn.shopify.com/s/files/1/0963/3965/6980/files/DELTA3Classic.png"
@@ -187,14 +184,14 @@
       "amazon": {
         "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:44.524Z",
+        "checkedAt": "2026-11-30T18:52:10.195Z",
         "source": "amazon"
       },
       "ecoflow": {
         "price": 799,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:47.152Z",
+        "checkedAt": "2026-11-30T18:52:12.829Z",
         "source": "shopify",
         "title": "DELTA 3 / Geen accessoire",
         "image": "https://cdn.shopify.com/s/files/1/0963/3965/6980/files/ecoflow-delta-3-series-portable-power-station-60905350299991.png"
@@ -204,13 +201,13 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:47.250Z",
+        "checkedAt": "2026-11-30T18:52:12.905Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "amazon": {
         "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:47.250Z",
+        "checkedAt": "2026-11-30T18:52:12.906Z",
         "source": "amazon"
       }
     },
@@ -218,13 +215,13 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:49.881Z",
+        "checkedAt": "2026-11-30T18:52:15.543Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "amazon": {
         "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:49.881Z",
+        "checkedAt": "2026-11-30T18:52:15.543Z",
         "source": "amazon"
       }
     },
@@ -232,7 +229,7 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:52.712Z",
+        "checkedAt": "2026-11-30T18:52:18.179Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       }
     },
@@ -240,14 +237,14 @@
       "amazon": {
         "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:52.712Z",
+        "checkedAt": "2026-11-30T18:52:18.179Z",
         "source": "amazon"
       },
       "ecoflow": {
         "price": 549,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:55.543Z",
+        "checkedAt": "2026-11-30T18:52:20.815Z",
         "source": "shopify",
         "title": "RIVER 2 Pro (Member Price)",
         "image": "https://cdn.shopify.com/s/files/1/0963/3965/6980/files/products_ecoflow-river-2-pro-portable-power-station-42466006433956.png"
@@ -257,14 +254,14 @@
       "amazon": {
         "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:55.694Z",
+        "checkedAt": "2026-11-30T18:52:20.901Z",
         "source": "amazon"
       },
       "ecoflow": {
         "price": 299,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:58.320Z",
+        "checkedAt": "2026-11-30T18:52:23.640Z",
         "source": "shopify",
         "title": "RIVER 3 Plus / /",
         "image": "https://cdn.shopify.com/s/files/1/0963/3965/6980/files/ecoflow-river-3-plus-portable-power-station-1146556335.png"
@@ -274,13 +271,13 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:21:58.407Z",
+        "checkedAt": "2026-11-30T18:52:23.718Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "amazon": {
         "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:21:58.407Z",
+        "checkedAt": "2026-11-30T18:52:23.718Z",
         "source": "amazon"
       }
     },
@@ -288,14 +285,14 @@
       "amazon": {
         "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:22:01.238Z",
+        "checkedAt": "2026-11-30T18:52:26.354Z",
         "source": "amazon"
       },
       "ecoflow": {
         "price": 399,
         "available": true,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:22:04.070Z",
+        "checkedAt": "2026-11-30T18:52:28.990Z",
         "source": "shopify",
         "title": "RIVER 2 Max",
         "image": "https://cdn.shopify.com/s/files/1/0963/3965/6980/files/products_ecoflow-river-2-max-portable-power-station-42462847271076.png"
@@ -305,30 +302,27 @@
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:22:04.201Z",
+        "checkedAt": "2026-11-30T18:52:29.079Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "amazon": {
-        "price": 269,
-        "available": true,
+        "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:22:04.201Z",
-        "source": "amazon",
-        "title": "Jackery Explorer 500v2 Draagbare Powerstation, 512Wh/500W LFP-accu",
-        "image": "https://m.media-amazon.com/images/I/61-agGvyrDL._AC_SL1500_.jpg"
+        "checkedAt": "2026-11-30T18:52:29.079Z",
+        "source": "amazon"
       }
     },
     "anker-solix-f1500": {
       "bol": {
         "available": null,
         "status": "manual",
-        "checkedAt": "2026-11-29T15:22:07.471Z",
+        "checkedAt": "2026-11-30T18:52:31.716Z",
         "note": "Handmatig bijgewerkt in bol-urls.ts"
       },
       "amazon": {
         "available": null,
         "status": "ok",
-        "checkedAt": "2026-11-29T15:22:07.471Z",
+        "checkedAt": "2026-11-30T18:52:31.716Z",
         "source": "amazon"
       }
     }
