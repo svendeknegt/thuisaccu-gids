@@ -1,6 +1,6 @@
 # Catalog sync rapport
 
-Gegenereerd: 2026-12-17T12:43:57.412Z
+Gegenereerd: 2026-12-18T12:21:51.442Z
 
 - OK: 25
 - Handmatig (Bol): 16
