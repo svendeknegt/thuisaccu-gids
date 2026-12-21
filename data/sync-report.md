@@ -1,6 +1,6 @@
 # Catalog sync rapport
 
-Gegenereerd: 2026-12-20T11:54:03.196Z
+Gegenereerd: 2026-12-21T14:45:44.147Z
 
 - OK: 25
 - Handmatig (Bol): 16
@@ -11,10 +11,10 @@ Gegenereerd: 2026-12-20T11:54:03.196Z
 | Product | Winkel | Prijs | Beschikbaar |
 |---------|--------|-------|-------------|
 | ecoflow-delta-pro-3 | ecoflow | €3299 | ja |
-| bluetti-elite-300 | bluetti | €1399 | ja |
+| bluetti-elite-300 | bluetti | €1499 | ja |
 | ecoflow-delta-2-max | ecoflow | €1199 | ja |
 | ecoflow-delta-3-max | ecoflow | €1299 | ja |
-| bluetti-elite-200-v2 | bluetti | €999 | ja |
+| bluetti-elite-200-v2 | bluetti | €1149 | ja |
 | ecoflow-delta-2 | amazon | €599 | ja |
 | ecoflow-delta-2 | ecoflow | €599 | ja |
 | ecoflow-delta-3-plus | amazon | €849 | ja |
