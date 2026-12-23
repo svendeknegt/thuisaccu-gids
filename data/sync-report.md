@@ -1,6 +1,6 @@
 # Catalog sync rapport
 
-Gegenereerd: 2026-12-22T13:46:56.329Z
+Gegenereerd: 2026-12-23T13:28:41.522Z
 
 - OK: 25
 - Handmatig (Bol): 16
@@ -21,6 +21,7 @@ Gegenereerd: 2026-12-22T13:46:56.329Z
 | ecoflow-delta-3 | ecoflow | €799 | ja |
 | ecoflow-river-2-pro | ecoflow | €549 | ja |
 | ecoflow-river-3-plus | ecoflow | €299 | ja |
+| ecoflow-river-2-max | amazon | €399 | ja |
 | ecoflow-river-2-max | ecoflow | €399 | ja |
 
 ## Bol.com
